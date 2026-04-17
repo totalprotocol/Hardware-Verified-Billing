@@ -1,0 +1,121 @@
+# Sentinel Core – Commercial License Agreement
+
+**Version 1.0 | Effective Date: 2026-04-17**
+
+This Commercial License Agreement (the **“Agreement”**) is a legal contract between you (either an individual or a legal entity, **“Licensee”** or **“you”**) and TOTAL Protocol (**“Licensor”**), the provider of Sentinel Core Black Box Integration Kit (the **“Software”**, **“Firmware”**, **“Documentation”**, collectively **“Black Box”**).
+
+By downloading, accessing, or using the Black Box, you agree to be bound by the terms of this Agreement. If you do not agree, do not download, access, or use the Black Box.
+
+---
+
+## 1. Definitions
+
+- **“Black Box”** means the encrypted archive containing FPGA bitstreams, ASIC firmware binaries, software libraries, API documentation, integration guides, test suites, and any other files provided by Licensor under this Agreement.
+- **“Subscription Plan”** means the paid or trial plan (Evaluation, Enterprise, Space‑grade, Moonlight, or any trial level) selected by Licensee, as described in the README.
+- **“Node”** means a single gNB (ground or satellite‑borne) or a single satellite regenerative payload where the Black Box is deployed.
+- **“Trial Period”** means a time‑limited (30, 90, or up to 12 months) access to a feature‑restricted version of the Black Box as defined in the README.
+
+---
+
+## 2. Grant of License
+
+### 2.1 Paid Subscriptions
+Upon payment of the applicable fee and subject to compliance with this Agreement, Licensor grants Licensee a **non‑exclusive, non‑transferable, non‑sublicensable, worldwide** license to:
+- Use the Black Box binaries on the number of Nodes specified in the Subscription Plan.
+- Integrate the Black Box into Licensee’s own 5G/6G NTN infrastructure.
+- Internally deploy the verification libraries and tools.
+
+### 2.2 Trial Licenses
+For Trial Periods, Licensor grants a **temporary, non‑production** license strictly for evaluation and proof‑of‑concept purposes. The trial binaries contain a time‑lock that disables functionality after the trial period. Licensee may not use trial binaries in live commercial networks without a paid subscription.
+
+### 2.3 Academic / Research License
+Holders of a valid .edu email address may request a free non‑commercial license for academic research only. Commercial use is prohibited.
+
+---
+
+## 3. Restrictions
+
+Licensee shall NOT:
+
+- **Reverse engineer, decompile, disassemble, or otherwise attempt to derive the source code** of any binary or firmware provided in the Black Box.
+- **Remove, alter, or circumvent** any time‑lock, encryption, or license enforcement mechanism.
+- **Redistribute, sublicense, sell, rent, lease, or lend** the Black Box or any portion thereof to any third party.
+- **Use the Black Box** to develop a competing product or service.
+- **Publish benchmarks** or performance tests without prior written consent of Licensor.
+- **Use the Black Box** in any manner that violates applicable laws or regulations (including export control).
+
+---
+
+## 4. Ownership and Intellectual Property
+
+The Black Box, including all binaries, firmware, documentation, and associated intellectual property, is **owned exclusively by Licensor** (TOTAL Protocol). No transfer of ownership occurs under this Agreement. Licensee acknowledges that the Black Box contains trade secrets and proprietary algorithms, including but not limited to the Poseidon ZK‑hash hardware implementation and Peltier Logic Migration.
+
+---
+
+## 5. Data Collection and Privacy
+
+During any Trial Period, the Black Box may collect **anonymised, aggregated statistics** about billing anomalies, attempted fraud patterns, and system performance. This data is used solely to generate the end‑of‑trial report. Licensor does **not** collect personal data or user content.
+
+- **If Licensee purchases a full subscription**, the collected data is provided to Licensee as a forensic report.
+- **If Licensee does not purchase**, all collected data is permanently deleted within 30 days after trial expiry.
+
+For paid subscriptions, Licensee may opt out of any telemetry by configuring the software accordingly (see documentation).
+
+---
+
+## 6. Support and Updates
+
+Support is provided according to the Subscription Plan selected:
+- **Evaluation / Sandbox / Lab Trial**: best‑effort community support via Telegram bot.
+- **Enterprise / Space‑grade / Moonlight**: 24/7 support with defined SLA (1h critical, 12h normal).
+- **Pilot Trial**: dedicated engineer, weekly calls.
+
+Updates (new bitstreams, security patches) are included for the duration of the active subscription.
+
+---
+
+## 7. Fees and Payment
+
+Subscription fees are as published in the README and may be updated by Licensor with 30 days’ notice. Fees are non‑refundable except as required by law. Pilot trial deposits are fully credited toward the first annual license if Licensee converts within 14 days after trial end.
+
+---
+
+## 8. Term and Termination
+
+- **Paid Subscriptions**: Term is one year, automatically renewing unless either party gives written notice of non‑renewal at least 30 days before expiry.
+- **Trial Licenses**: Term ends on the expiry date stated in the trial offer. The time‑lock in the binaries will disable the software.
+- **Termination for Breach**: Licensor may terminate this Agreement immediately if Licensee violates any restriction (Section 3). Upon termination, Licensee must delete all copies of the Black Box and certify in writing.
+
+---
+
+## 9. Disclaimer of Warranties
+
+THE BLACK BOX IS PROVIDED **“AS IS”** AND **“AS AVAILABLE”** WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON‑INFRINGEMENT. LICENSOR DOES NOT WARRANT THAT THE BLACK BOX WILL BE ERROR‑FREE, UNINTERRUPTED, OR THAT IT WILL MEET LICENSEE’S REQUIREMENTS.
+
+---
+
+## 10. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL LICENSOR BE LIABLE FOR ANY SPECIAL, INCIDENTAL, INDIRECT, OR CONSEQUENTIAL DAMAGES WHATSOEVER (INCLUDING, WITHOUT LIMITATION, DAMAGES FOR LOSS OF PROFITS, BUSINESS INTERRUPTION, LOSS OF DATA) ARISING OUT OF THE USE OR INABILITY TO USE THE BLACK BOX, EVEN IF LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. LICENSOR’S TOTAL CUMULATIVE LIABILITY SHALL NOT EXCEED THE FEES PAID BY LICENSEE IN THE 12 MONTHS PRECEDING THE CLAIM.
+
+---
+
+## 11. Governing Law
+
+This Agreement shall be governed by the laws of **the Netherlands** (for ESA‑related contracts) or **England and Wales** (at Licensor’s option), excluding its conflict of law provisions. Any dispute shall be resolved by the competent courts of Amsterdam, the Netherlands.
+
+---
+
+## 12. Entire Agreement
+
+This Agreement constitutes the entire understanding between the parties and supersedes all prior agreements, proposals, and representations. Any waiver or modification must be in writing signed by both parties.
+
+---
+
+**By downloading, accessing, or using the Black Box, you acknowledge that you have read, understood, and agree to be bound by this Agreement.**
+
+**TOTAL Protocol**  
+Contact: totalprotocol@proton.me  
+Telegram: @tec_support_bot
+
+---
